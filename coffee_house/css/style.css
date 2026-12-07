@@ -1,0 +1,143 @@
+.section {
+    display: flex;
+    padding: 40px;
+    width: 40%;
+    margin: auto;
+}
+
+.section .text {
+    margin: 5px;
+    font-size: 20px;
+    color: #ff9393;
+}
+
+/*ダークモード*/
+body.dark .section .text{
+    color: #93fff2;
+}
+
+.section img {
+    height: 250px;
+    margin-left: 220;
+    border-radius: 3em;
+}
+
+.tabs {
+    max-width: 800px;
+    margin: auto;
+}
+
+.tabs input {
+    display: none;
+}
+
+.tabs label {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #ffdbdb;
+    color: rgb(205, 27, 27);
+    margin-right: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+/*ダークモード*/
+body.dark .tabs label{
+    background: #93fff2;
+    color: #0800ff;
+}
+
+.tabs label:hover {
+    background: #ffafaf;
+}
+
+/*ダークモード*/
+body.dark .tabs label:hover{
+    background: #5eacff;
+}
+
+ul li {
+    list-style: none;
+    font-size: 30px;
+    gap: 10px;
+    align-items: center;
+    display: flex;
+}
+
+.content {
+    display: none;
+    padding: 20px;
+    background: #ffc2c2;
+    border: 1px solid hsl(0, 100%, 70%);
+}
+
+/*ダークモード*/
+body.dark .content{
+    background: #74d1ff;
+    border: 1px solid #2a91ff;
+}
+
+#coffee:checked ~ #content-coffee,
+#cake:checked ~ #content-cake,
+#fruit:checked ~ #content-fruit,
+#juice:checked ~ #content-juice,
+#address:checked ~ #content-address {
+    display: block;
+}
+
+.section .text {
+    animation: f 2s ease-out;
+}
+@keyframes f{
+    0%{opacity: 0; transform: translateX(-40px); color: #ffe5e5;}
+    100%{opacity: 1; transform: translateX(0); color: #ff9393;}
+}
+
+.content ul li {
+    padding: 8px 12px;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.content ul li:hover {
+    background: #ff9595;
+}
+
+/*ダークモード*/
+body.dark .content ul li:hover {
+    background: #5eacff;
+}
+
+footer{
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    background: #ffafaf;
+    color: white;
+    font-size: 20px;
+    line-height: 1;
+}
+
+/*ダークモード*/
+body.dark footer{
+    background: #93fff2;
+    color: rgb(62, 62, 62);
+}
+
+body.dark{
+    background: rgb(62, 62, 62);
+}
+
+button{
+    display: block;
+    margin: auto;
+    padding: 6px;
+    border-radius: 4px;
+    background: gray;
+    cursor: pointer;
+    border: none;
+}
+button:hover{
+    background-color: rgb(224, 224, 224);
+}
